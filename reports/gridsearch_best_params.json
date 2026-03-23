@@ -1,0 +1,4 @@
+{
+  "model__max_depth": null,
+  "model__min_samples_leaf": 5
+}
